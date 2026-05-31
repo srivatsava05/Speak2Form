@@ -1,0 +1,35 @@
+{
+    "name": "speak2form-frontend",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "axios": "^1.4.0",
+        "extendable-media-recorder": "^9.2.37",
+        "extendable-media-recorder-wav-encoder": "^7.0.137",
+        "framer-motion": "^10.12.16",
+        "lucide-react": "^0.263.1",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4.2.4",
+        "@types/react": "^18.2.13",
+        "@types/react-dom": "^18.2.6",
+        "@vitejs/plugin-react": "^4.0.0",
+        "autoprefixer": "^10.5.0",
+        "eslint": "^8.44.0",
+        "eslint-plugin-react": "^7.32.2",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "eslint-plugin-react-refresh": "^0.4.1",
+        "postcss": "^8.5.11",
+        "tailwindcss": "^4.2.4",
+        "vite": "^8.0.10"
+    }
+}
